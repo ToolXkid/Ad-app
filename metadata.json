@@ -1,0 +1,6 @@
+{
+  "name": "Simple Ad Reward",
+  "description": "A single-screen application with a simple WATCH AD & EARN button that loads and plays a Google AdMob rewarded ad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
